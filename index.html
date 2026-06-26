@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+    <title>🌸 Chúc mừng ngày đẹp - Mẹ yêu 🌸</title>
+    <!-- Font Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Quicksand:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(145deg, #fce4ec 0%, #f8e8e0 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Quicksand', sans-serif;
+            padding: 20px;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        .card {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(255, 250, 245, 0.65);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            border-radius: 56px 56px 48px 48px;
+            box-shadow: 0 30px 60px rgba(180, 100, 100, 0.25), 
+                        0 10px 20px rgba(0,0,0,0.05),
+                        inset 0 1px 3px rgba(255,255,255,0.6);
+            padding: 28px 24px 36px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 215, 200, 0.3);
+            position: relative;
+            z-index: 10;
+        }
+
+        .cover-image {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: 40px 40px 28px 28px;
+            overflow: hidden;
+            box-shadow: 0 12px 24px rgba(140, 70, 60, 0.20);
+            margin-bottom: 18px;
+            background: #ffe8e0;
+            border: 2px solid rgba(255, 230, 220, 0.6);
+            transition: 0.2s;
+        }
+
+        .cover-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.3s ease;
+        }
+
+        .cover-image:hover img {
+            transform: scale(1.02);
+        }
+
+        .greeting {
+            text-align: center;
+            padding: 4px 0 12px;
+        }
+
+        .day-badge {
+            display: inline-block;
+            background: rgba(235, 120, 100, 0.15);
+            backdrop-filter: blur(2px);
+            padding: 6px 20px;
+            border-radius: 60px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            color: #9e5e4e;
+            border: 1px solid rgba(200, 130, 110, 0.25);
+            margin-bottom: 12px;
+            box-shadow: 0 2px 6px rgba(190, 100, 80, 0.08);
+        }
+
+        .main-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-size: 2.1rem;
+            line-height: 1.2;
+            color: #63362a;
+            text-shadow: 0 2px 10px rgba(220, 150, 130, 0.2);
+            margin-bottom: 8px;
+            letter-spacing: 1px;
+        }
+
+        .sub-name {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            font-style: italic;
+            font-size: 1.8rem;
+            color: #b34e3a;
+            background: linear-gradient(135deg, #b34e3a, #d47a5a);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            margin: 6px 0 12px;
+            letter-spacing: 1px;
+            text-shadow: 0 0 20px rgba(200, 100, 70, 0.2);
+        }
+
+        .poem {
+            background: rgba(255, 240, 235, 0.4);
+            backdrop-filter: blur(4px);
+            -webkit-backdrop-filter: blur(4px);
+            padding: 18px 18px 10px;
+            border-radius: 48px 16px 48px 16px;
+            margin: 16px 0 18px;
+            border: 1px solid rgba(255, 200, 180, 0.3);
+            box-shadow: inset 0 0 0 1px rgba(255, 220, 210, 0.5);
+        }
+
+        .poem p {
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #3f2a22;
+            font-weight: 400;
+            font-family: 'Quicksand', sans-serif;
+            margin-bottom: 8px;
+        }
+
+        .poem .highlight {
+            font-weight: 700;
+            color: #a1462e;
+            background: linear-gradient(120deg, #f9d6c8, #fce3d8);
+            padding: 0 6px;
+            border-radius: 20px;
+            display: inline-block;
+        }
+
+        .long-wish {
+            background: rgba(255, 235, 225, 0.3);
+            backdrop-filter: blur(2px);
+            padding: 18px 18px;
+            border-radius: 32px 8px 32px 8px;
+            margin: 10px 0 10px;
+            border-left: 5px solid #dba38a;
+            box-shadow: 0 4px 8px rgba(150, 80, 60, 0.06);
+            font-size: 1.05rem;
+            line-height: 1.7;
+            color: #3b2820;
+            font-weight: 400;
+            text-align: left;
+            word-break: break-word;
+        }
+
+        .long-wish strong {
+            color: #a14d34;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .long-wish .mom-name {
+            font-size: 1.3rem;
+            font-weight: 700;
+            background: linear-gradient(145deg, #a14228, #c06848);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            display: inline-block;
+            padding: 0 4px;
+        }
+
+        .footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 20px;
+            padding: 0 4px;
+            font-size: 0.9rem;
+            color: #7b5444;
+            border-top: 1px dashed rgba(180, 120, 100, 0.2);
+            padding-top: 16px;
+            flex-wrap: wrap;
+        }
+
+        .footer .date {
+            font-weight: 500;
+            background: rgba(200, 140, 120, 0.08);
+            padding: 6px 18px;
+            border-radius: 40px;
+            font-size: 0.9rem;
+            backdrop-filter: blur(2px);
+            border: 1px solid rgba(200, 150, 130, 0.15);
+        }
+
+        .footer .heart {
+            color: #b34e3a;
+            font-size: 1.3rem;
+            animation: pulseHeart 1.8s infinite;
+        }
+
+        @keyframes pulseHeart {
+            0% { transform: scale(1); opacity: 0.8; }
+            50% { transform: scale(1.3); opacity: 1; }
+            100% { transform: scale(1); opacity: 0.8; }
+        }
+
+        .particle-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(235, 160, 140, 0.15);
+            backdrop-filter: blur(1px);
+            box-shadow: 0 0 20px rgba(240, 180, 160, 0.05);
+            width: 80px;
+            height: 80px;
+            animation: floatParticle 24s infinite alternate ease-in-out;
+        }
+
+        .particle:nth-child(1) { top: 8%; left: 2%; width: 120px; height: 120px; background: radial-gradient(circle at 30% 30%, rgba(245, 180, 160, 0.08), transparent 70%); animation-duration: 28s; }
+        .particle:nth-child(2) { bottom: 12%; right: 2%; width: 160px; height: 160px; background: radial-gradient(circle at 70% 70%, rgba(235, 200, 180, 0.08), transparent 70%); animation-duration: 32s; }
+        .particle:nth-child(3) { top: 50%; left: 85%; width: 100px; height: 100px; background: radial-gradient(circle at 50% 50%, rgba(255, 200, 180, 0.06), transparent 70%); animation-duration: 22s; }
+        .particle:nth-child(4) { top: 20%; left: 80%; width: 70px; height: 70px; background: radial-gradient(circle, rgba(240, 170, 150, 0.08), transparent 70%); animation-duration: 20s; }
+        .particle:nth-child(5) { bottom: 30%; left: 5%; width: 90px; height: 90px; background: radial-gradient(circle, rgba(235, 150, 130, 0.06), transparent 70%); animation-duration: 26s; }
+
+        @keyframes floatParticle {
+            0% { transform: translate(0, 0) scale(1) rotate(0deg); opacity: 0.2; }
+            33% { transform: translate(30px, -30px) scale(1.1) rotate(8deg); opacity: 0.5; }
+            66% { transform: translate(-20px, 20px) scale(0.9) rotate(-5deg); opacity: 0.3; }
+            100% { transform: translate(10px, -10px) scale(1.05) rotate(3deg); opacity: 0.6; }
+        }
+
+        .glow {
+            animation: glowPulse 3s infinite alternate;
+        }
+
+        @keyframes glowPulse {
+            0% { text-shadow: 0 0 2px rgba(200, 120, 90, 0.1); }
+            100% { text-shadow: 0 0 20px rgba(200, 120, 90, 0.25), 0 0 40px rgba(200, 100, 70, 0.1); }
+        }
+
+        @media (max-width: 460px) {
+            .card { padding: 20px 18px 28px; }
+            .main-title { font-size: 1.7rem; }
+            .sub-name { font-size: 1.5rem; }
+            .poem p { font-size: 1rem; }
+            .long-wish { font-size: 0.95rem; padding: 14px; }
+            .footer { font-size: 0.8rem; flex-direction: column; gap: 10px; }
+        }
+
+        .celebrate-tag {
+            text-align: right;
+            opacity: 0.3;
+            font-size: 0.7rem;
+            color: #906050;
+            margin-top: 4px;
+            font-weight: 300;
+            letter-spacing: 2px;
+        }
+
+        .flower-deco {
+            display: inline-block;
+            font-size: 1.2rem;
+            margin: 0 4px;
+            filter: drop-shadow(0 0 6px rgba(200, 140, 120, 0.2));
+        }
+    </style>
+</head>
+<body>
+
+    <div class="particle-bg">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <div class="card">
+        <div class="cover-image">
+            <img src="https://cdn.phototourl.com/free/2026-06-26-2543b629-1bdc-4d27-84c8-f244dc353ce2.jpg" alt="Ảnh bìa ngày đặc biệt" loading="lazy">
+        </div>
+
+        <div class="greeting">
+            <div class="day-badge">
+                <span>🌸 Thứ Sáu, 26 tháng 6, 2026 🌸</span>
+            </div>
+            <h1 class="main-title glow">
+                Chúc mừng ngày đẹp
+            </h1>
+            <div class="sub-name">
+                MẸ NGUYỄN THỊ DIỆU HIỀN
+            </div>
+        </div>
+
+        <div class="poem">
+            <p>
+                <span class="flower-deco">🌺</span> 
+                <em>Mẹ đẹp nhẹ đòi hòa rạng ngời</em> 
+                <span class="flower-deco">🌺</span>
+            </p>
+            <p>
+                <span class="highlight">Con yêu nụ cười và ánh mắt mẹ</span>
+            </p>
+            <p style="font-size:0.9rem; opacity:0.7; margin-top: 4px;">
+                — Một ngày thật đẹp để yêu thương mẹ —
+            </p>
+        </div>
+
+        <!-- LỜI CHÚC DÀI, ẤM ÁP, TỪ CON DÀNH CHO MẸ -->
+        <div class="long-wish">
+            <p style="font-weight: 400; margin-bottom: 4px;">
+                🌼 <strong>Mẹ yêu quý của con!</strong> 🌼
+            </p>
+            <p>
+                Hôm nay, ngày thứ Sáu đặc biệt 26 tháng 6 năm 2026, 
+                con muốn dành tặng mẹ những lời chúc từ trái tim con. 
+                <span class="mom-name">Nguyễn Thị Diệu Hiền</span> — 
+                mẹ là người phụ nữ tuyệt vời nhất, luôn rạng rỡ như ánh bình minh. 
+                Con cầu mong mẹ luôn <strong>khỏe mạnh, bình an</strong>, 
+                và <strong>mãi không già</strong> theo năm tháng. 
+                Nụ cười của mẹ là động lực, ánh mắt mẹ là bến bờ bình yên. 
+                Chúc mẹ luôn hạnh phúc, tràn đầy năng lượng, 
+                và được yêu thương như mẹ đã dành cho con. 
+                Hôm nay và mãi mãi, mẹ xứng đáng nhận được những điều tốt đẹp nhất. 
+                <span style="display: inline-block; margin-top: 6px; font-weight: 600; color: #a14d34;">💖 Con yêu mẹ vô cùng! 💖</span>
+            </p>
+        </div>
+
+        <div class="footer">
+            <span class="date">📅 26.06.2026</span>
+            <span class="heart">❤️</span>
+            <span style="display: flex; align-items: center; gap: 6px; background: rgba(200,140,120,0.04); padding: 4px 14px; border-radius: 40px;">
+                <span>✨</span> 
+                <span style="font-weight: 500;">Mãi không già</span>
+                <span>✨</span>
+            </span>
+        </div>
+
+        <div class="celebrate-tag">
+            celebrateDate();  🎉
+        </div>
+    </div>
+
+    <script>
+        (function() {
+            console.log('🌸 Chúc mừng ngày đẹp 26/06/2026 - MẸ NGUYỄN THỊ DIỆU HIỀN mãi không già! 🌸');
+        })();
+    </script>
+</body>
+</html>
